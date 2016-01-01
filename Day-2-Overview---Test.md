@@ -1,5 +1,3 @@
-![image alt text](image_0.png)
-
 **Fundamentals of Data Analysis & Visualization (Using Stata)**
 
 Instructors: Tim Essam, Aaron Chafetz, Laura Hughes
